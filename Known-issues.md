@@ -14,6 +14,7 @@
 
 ## General
 1. (TEM-92) When using the "-follow" parameter in case of a folder where TempelPlus has read only rights then the application will end up in a continous loop (as deleting the input file is not possible).
+1. (TEM-18) When an error situation is detected while using the "-follow" mode with commands other than "sign" and "extract" then follow mode is terminated and the error is returned to the user. In case of "sign" and "extract" commands, the erroneous file is saved to a separate folder and the process is continued with the next input file. 
 1. (TEM-64) Location of logging output can be configured from two separate configuration files: Tempelplus/Tempelplus.conf, (parameter log_file) and Tempelplus/JDigiDoc/log4j.properties (parameter log4j.appender.file.file). In order to get all the logging output, both of the configuration parameters should point to the same value. 
 1. (TEM-91, TEM-38) In case of some environments (e.g. Windows server 2008 R2), reading the TempelPlus configuration settings may fail, causing NullpointerException to be thrown (at Tempelplus.readConfig(Tempelplus.java:523)). Workaround is to always use the "-config /some/path/TempelPlus.conf" parameter pointing to the TempelPlus.conf file's location.
 1. (TEM-87) TempelPlus doesn't support using certificates which have '\' (backslash) characters in the CN field's value. 
@@ -21,3 +22,4 @@
 1. (TEM-70) TempelPlus supports specifying the location of configuration file with command line parameter "-config /some/path/TempelPlus.conf". However, this functionality is not documented in the TempelPlus User Manual. 
 1. (TEM-33) Using mapped network drives as input or output folder locations is not supported (e.g. in case of Windows operating systems and Samba file servers).
 1. (TEM-40) In case of the TempelPlus automated tests, the testCleanUp() function does not delete all the additional files from TestData directory that were created when running the tests. 
+1. (TEM-46) Uninstallation of TempelPlus requires Java to be installed in the system. 
