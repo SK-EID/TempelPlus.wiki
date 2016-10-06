@@ -5,6 +5,7 @@
 1. (TEM-93) Creating an unsigned container with "container" command fails if the data file to be added to the container doesn't have a file extension (i.e. doesn't contain a '.' symbol in its name). 
 1. (TEM-35) When using the "extract" command with optional "-verify" parameter (i.e. data file extraction should be done only if the container’s signature is valid) then extraction is done also in case of unsigned containers that do not have any signatures. 
 1. (TEM-84) Modifying digitally signed documents (creating new documents, adding/removing signatures) in old SK-XML 1.0, DIGIDOC-XML 1.1 and DIGIDOC-XML 1.2 formats is not supported.
+1. (TEM-41) Signing large files (>20Mb) is not supported. 
 
 ## Encryption & decryption
 1. (TEM-88) Decrypting CDOC documents created with DigiDoc3 Crypto v3.9 desktop application fails as the temporary intermediary DDOC containers used by DigiDoc3 Crypto v3.9 are in incorrect format. 
@@ -18,4 +19,5 @@
 1. (TEM-87) TempelPlus doesn't support using certificates which have '\' (backslash) characters in the CN field's value. 
 1. (TEM-81) Installation process of a new TempelPlus version overwrites previous version of TempelPlus.conf file, including possible modifications made by the user. 
 1. (TEM-70) TempelPlus supports specifying the location of configuration file with command line parameter "-config /some/path/TempelPlus.conf". However, this functionality is not documented in the TempelPlus User Manual. 
-
+1. (TEM-33) Using mapped network drives as input or output folder locations is not supported (e.g. in case of Windows operating systems and Samba file servers).
+1. (TEM-40) In case of the TempelPlus automated tests, the testCleanUp() function does not delete all the additional files from TestData directory that were created when running the tests. 
