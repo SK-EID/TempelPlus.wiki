@@ -1,5 +1,6 @@
 # Known issues of TempelPlus software
 
+1. (TEM-89) Decryption of CDOC files that have been created without using a temporary intermediate DDOC container (the default encryption mechanism used in DigiDoc3 Crypto desktop application since v3.10) is not supported. 
 1. (TEM-90) When at first creating an unsigned container with "container" command and later adding a signature to the container with "sign" command then the signature is erroneously created without an OCSP confirmation (BES profile). Fixed in development, see https://github.com/sertkeskus/TempelPlus/commit/2b5ae63da659379091fd7ea1d0590d4d35ffc5fe  
 1. (TEM-64) Location of logging output can be configured from two separate configuration files: Tempelplus/Tempelplus.conf, (parameter log_file) and Tempelplus/JDigiDoc/log4j.properties (parameter log4j.appender.file.file). In order to get all the logging output, both of the configuration parameters should point to the same value. 
 1. (TEM-93) Creating an unsigned container with "container" command fails if the data file to be added to the container doesn't have a file extension (i.e. doesn't contain a '.' symbol in its name). 
