@@ -6,11 +6,13 @@
 1. (TEM-35) When using the "extract" command with optional "-verify" parameter (i.e. data file extraction should be done only if the container’s signature is valid) then extraction is done also in case of unsigned containers that do not have any signatures. 
 1. (TEM-84) Modifying digitally signed documents (creating new documents, adding/removing signatures) in old SK-XML 1.0, DIGIDOC-XML 1.1 and DIGIDOC-XML 1.2 formats is not supported.
 1. (TEM-41) Signing large files (>20Mb) is not supported. 
+1. (TEM-27) The "extract" command does not work without specifying the output folder. 
 
-## Encryption & decryption
+## Encryption & decryption operations
 1. (TEM-88) Decrypting CDOC documents created with DigiDoc3 Crypto v3.9 desktop application fails as the temporary intermediary DDOC containers used by DigiDoc3 Crypto v3.9 are in incorrect format. 
 1. (TEM-89) Decryption of CDOC files that have been created without using a temporary intermediate DDOC container (the default encryption mechanism used in DigiDoc3 Crypto desktop application since v3.10) is not supported. 
 1. (TEM-34) When decrypting in follow mode then the last file that is processed remains bound with the TempelPlus session, i.e. the last decryption result cannot be deleted from the output folder (but can be copied) until TempelPlus is terminated or a new file in the queue is taken for processing. 
+1. (TEM-17) Tempelplus may sometimes fail when decrypting a CDOC container where the initial encrypted data file is an empty file. 
 
 ## General
 1. (TEM-92) When using the "-follow" parameter in case of a folder where TempelPlus has read only rights then the application will end up in a continous loop (as deleting the input file is not possible).
