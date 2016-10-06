@@ -12,4 +12,4 @@
 ## General
 1. (TEM-92) When using the "-follow" parameter in case of a folder where TempelPlus has read only rights then the application will end up in a continous loop (as deleting the input file is not possible).
 1. (TEM-64) Location of logging output can be configured from two separate configuration files: Tempelplus/Tempelplus.conf, (parameter log_file) and Tempelplus/JDigiDoc/log4j.properties (parameter log4j.appender.file.file). In order to get all the logging output, both of the configuration parameters should point to the same value. 
-
+1. (TEM-91) In case of some environments, java.lang.reflect.InvocationTargetException may be thrown if initialisation of TempelPlus configuration parameters fails. Solution is to always use the "-config" parameter pointing to the TempelPlus.conf file's location.
