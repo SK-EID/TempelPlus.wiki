@@ -23,5 +23,6 @@
 1. (TEM-81) Installation process of a new TempelPlus version overwrites previous version of TempelPlus.conf file, including possible modifications made by the user. 
 1. (TEM-70) TempelPlus supports specifying the location of configuration file with command line parameter "-config /some/path/TempelPlus.conf". However, this functionality is not documented in the TempelPlus User Manual. 
 1. (TEM-33) Using mapped network drives as input or output folder locations is not supported (e.g. in case of Windows operating systems and Samba file servers).
-1. (TEM-40) In case of the TempelPlus automated tests, the testCleanUp() function does not delete all the additional files from TestData directory that were created when running the tests. 
 1. (TEM-46) Uninstallation of TempelPlus requires Java to be installed in the system. 
+1. (TEM-40) In case of the TempelPlus automated tests, the testCleanUp() function does not delete all the additional files from TestData directory that were created when running the tests. 
+1. (TEM-22, TEM-29) Test case no 38 of TempelPlus automated tests may never terminate (due to using the follow mode). 
